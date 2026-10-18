@@ -53,3 +53,5 @@ npm run dev        # local dev
 npm run build      # production build to dist/
 npm run preview    # serve dist/
 ```
+
+- TODO: add the Google Docs edition to the page (copy lives in `src/site.config.ts`); tracked by a Notion task due 2026-10-24. The brag video already says "for Google Docs or Notion".
