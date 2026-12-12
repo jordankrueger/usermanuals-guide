@@ -25,5 +25,9 @@ import { site } from "../site.config";
     <slot />
     <Footer />
     <Analytics />
+    <script>
+      import { startErrorReporting } from '../lib/error-reporting.js';
+      startErrorReporting(import.meta.env.PUBLIC_GLITCHTIP_DSN);
+    </script>
   </body>
 </html>

@@ -10,10 +10,12 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "test": "vitest run"
+    "test": "vitest run",
+    "deploy": "test -n \"$USERMANUALS_GUIDE_GLITCHTIP_DSN\" || { echo \"deploy: USERMANUALS_GUIDE_GLITCHTIP_DSN is not set (open a new terminal so your secrets load); refusing to deploy with error reporting off\" >&2; exit 1; }; PUBLIC_GLITCHTIP_DSN=\"$USERMANUALS_GUIDE_GLITCHTIP_DSN\" npm run build && npx wrangler@4 pages deploy dist --project-name usermanuals-guide --branch main"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",
+    "@sentry/browser": "^11.27.0",
     "astro": "^7.0.0"
   },
   "devDependencies": {
