@@ -16,7 +16,7 @@ Sales page for the **User Manuals Template for Notion** ($79). Migrated off Carr
   and `FORM_FROM` from Cloudflare Pages env bindings only.
 - **Copy, price, and FAQ live in `src/site.config.ts`** — don't hardcode them elsewhere.
 - Static pages. The FAQ accordion is native `<details>`. The only client JS is Turnstile on the
-  contact form and the error reporter (`src/lib/error-reporting.js`, added 2026-12-12): browser
+  contact form and the error reporter (`src/lib/error-reporting.js`, added 2026-12-11): browser
   errors go to the personal GlitchTip (errors.memoryalpha.net, project usermanuals.guide), errors
   only, the SDK loads on the first error, no user data or IP, URLs without query string.
   Self-check: `node scripts/check-error-reporting.mjs`.
